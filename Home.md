@@ -15,4 +15,3 @@ Help is an online software to go to if you are interested in helping others with
 * ### Setting Limitations on Number of Assistances. (in dev, still being written)
 
 
-Copy SoJS 2021
