@@ -8,10 +8,9 @@ Help is an online software to go to if you are interested in helping others with
 
 ## Links:
 
-* ### Creating and new plea (in dev, still being written)
+* ### [Creating A New Plea (in dev)](https://github.com/sojs-coder/Help-/wiki/Creating-New-Pleas)
 * ### Assisting People (in dev, still being written)
 * ### [Signing Up](https://github.com/sojs-coder/Help-/wiki/Signing-Up)
 * ### Deleting your account (in dev, still being written)
-* ### Setting Limitations on Number of Assistances. (in dev, still being written)
 
 
