@@ -1,3 +1,8 @@
 # Creating New Pleas
 
-When you first sign up you will be routed to the URL "/~". This is the home page for when you are logged in and can do everything in Help! from here. Draw your eyes to the big blue button that says "+ Create". Click it, fill out required information, and if you want, set a max limit to the number of people who can claim assistance. You then hit "Create". (The rest of this wiki pertains to info still in development). The plea will appear at "/pleas". It should be the first one, as that is the most recent one. If your plea sinks to low, you can click on it, and hit refresh. It will go back to the top. You can only do this every 72 hours.
+Fill out the required information, and hit "create". You will then be routed to your plea-specific URL. You can share this with friends.
+People can then join you project by clicking "join". You will get a notification to accept them, and if you do, they will be routed to the repl link you provided. They can then help you with your project.
+
+Further reading:
+
+* [linking your repl](https://github.com/sojs-coder/Help-/wiki/Linking-A-Repl)
