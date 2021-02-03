@@ -12,6 +12,6 @@ Please note most features listed in this wiki are in dev.
 * ### Assisting People (in dev, still being written)
 * ### [Signing Up](https://github.com/sojs-coder/Help-/wiki/Signing-Up)
 * ### Deleting your account (in dev, still being written)
-* ### linking to a repl (being written)
+* ### [linking to a repl](https://github.com/sojs-coder/Help-/wiki/Linking-A-Repl)
 
 
