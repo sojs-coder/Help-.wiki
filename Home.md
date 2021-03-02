@@ -8,7 +8,7 @@ Please note most features listed in this wiki are in dev.
 
 ## Links:
 
-* ### [Creating A New Plea (in dev)](https://github.com/sojs-coder/Help-/wiki/Creating-New-Pleas)
+* ### [Creating A New Plea](https://github.com/sojs-coder/Help-/wiki/Creating-New-Pleas)
 * ### Assisting People (in dev, still being written)
 * ### [Signing Up](https://github.com/sojs-coder/Help-/wiki/Signing-Up)
 * ### Deleting your account (in dev, still being written)
