@@ -22,6 +22,16 @@ Copy and paste the link link into the text box, like so:
 Then, fill out the rest of the information, and click _post_. The repl links are securely stored via firebase, and only managed on the servers, never on the client, so you don't need to worry about them getting leaked.
 When someone clicks "join" you will get a request in you dashboard. Hit accept, and the will get a notification on _their_ dashboards. They then click "join" once more, and it routs them to the repl specified in the link. This way, they will be able to help you. Later on their will be bios and comments, so you can make sure someone is who they say they are.
 
+# Possible Security Issues
+When linking a repl, you always risk that that some people with malicious intent will offer their help, and when you accept it, they will delete your code, or mess around with it.
+### Solution:
+1. Create a landing page (recommended)
+
+   a. Link a repl that is not the actual repl, for example, a repl that runs a quiz, and stores the information in a file.
+E.G (in node.js): [a landing page](https://repl.it/@sojs/Help-Help-Landing)
+2. Back up your code
+
+   a. Back up your code to  thing like github. This is a hassle, and unrecommended.
 
 More reading: 
 * [creating new pleas](https://github.com/sojs-coder/Help-/wiki/Creating-New-Pleas)
