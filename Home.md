@@ -5,7 +5,7 @@ Help is an online tool to either find help, or help others. For example, if you 
 
 #### What do you wish to do on help?
 - [help others](https://github.com/sojs-coder/Help-/wiki/If-you-wish-to-help)
-- ask for help
+- [ask for help](https://github.com/sojs-coder/Help-/wiki/If-you-need-help)
 
 ***
 
