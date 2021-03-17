@@ -1,17 +1,4 @@
-# Welcome to the Help! wiki.
-## What is help
-Help is an online software to go to if you are interested in helping others with a project, or you need help with a project. Hosted on [repl.it](https://repl.it/@sojs/Help), and made mostly for replit users, as repl.it has no such software embedded on its site.
-Please note most features listed in this wiki are in dev.
+# Welcome to Help
 
-***
-
-
-## Links:
-
-* ### [Creating A New Plea](https://github.com/sojs-coder/Help-/wiki/Creating-New-Pleas)
-* ### Assisting People (in dev, still being written)
-* ### [Signing Up](https://github.com/sojs-coder/Help-/wiki/Signing-Up)
-* ### Deleting your account (in dev, still being written)
-* ### [linking to a repl](https://github.com/sojs-coder/Help-/wiki/Linking-A-Repl)
-
-
+### What is help?
+Help is an online tool to either find help, or help others. For example, if you are really good with back end, you can navigate to the [search page](https://help.sojs.repl.co/search), type in ["back end" and "back-end"](https://help.sojs.repl.co/search?q='back%20end'+back-end), and quickly find people who need help with back-end. If you click the "view" button, you will see a description of the plea for help. If it sounds interesting, you can click the "join" button. The owner of the plea will be sent a notification, and they can choose to accept, or ignore your offer. Sometimes, people will ask you to comment if you want to join, so they can get an idea of who you are and what you do. If they accept your offer, you will be sent a notification notifying you of the owners decision. A link will be proivided that points to a repl share link, so you will have editing permissions. 
