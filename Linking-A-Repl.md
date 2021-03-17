@@ -31,4 +31,4 @@ When linking a repl, you always risk that that some people with malicious intent
    a. This will allow you to talk to them and see if you * really * want them working on your project.
 
 More reading: 
-* [creating new pleas](https://github.com/sojs-coder/Help-/wiki/Creating-New-Pleas)
+* [If you need help](https://github.com/sojs-coder/Help-/wiki/Creating-New-Pleas)
