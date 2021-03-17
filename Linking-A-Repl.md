@@ -25,13 +25,10 @@ When someone clicks "join" you will get a request in you dashboard. Hit accept, 
 # Possible Security Issues
 When linking a repl, you always risk that that some people with malicious intent will offer their help, and when you accept it, they will delete your code, or mess around with it.
 ### Solution:
-1. Create a landing page (recommended)
-
-   a. Link a repl that is not the actual repl, for example, a repl that runs a quiz, and stores the information in a file.
-E.G (in node.js): [a landing page](https://repl.it/@sojs/Help-Help-Landing)
-2. Back up your code
-
-   a. Back up your code to  thing like github. This is a hassle, and unrecommended.
+1. Back up your code
+   a. This is very easy with a thing like repl.it. As a matter of fact, you can create a repo right from replit, and commit your code with a single click.
+2. In your description ask people to comment when they want to join
+   a. This will allow you to talk to them and see if you * really * want them working on your project.
 
 More reading: 
 * [creating new pleas](https://github.com/sojs-coder/Help-/wiki/Creating-New-Pleas)
