@@ -29,6 +29,7 @@ When linking a repl, you always risk that that some people with malicious intent
    a. This is very easy with a thing like repl.it. As a matter of fact, you can create a repo right from replit, and commit your code with a single click.
 2. In your description ask people to comment when they want to join
    a. This will allow you to talk to them and see if you * really * want them working on your project.
+3. Create  a "landing repl", where you ask for some more information. [here is an example](https://replit.com/@sojs/Test-Landing)
 
 More reading: 
 * [If you need help](https://github.com/sojs-coder/Help-/wiki/Creating-New-Pleas)
